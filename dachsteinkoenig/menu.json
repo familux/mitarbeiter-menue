@@ -1,4 +1,67 @@
 {
-  "aktualisiert": null,
-  "tage": []
+  "aktualisiert": "2026-12-03T11:36:03+01:00",
+  "tage": [
+    {
+      "datum": "2026-12-03",
+      "mahlzeiten": {
+        "ab": {
+          "suppe": [
+            [
+              "Tomatencremesuppe",
+              "",
+              ""
+            ]
+          ],
+          "vor": [
+            [
+              "Pfifferlinge",
+              "",
+              ""
+            ],
+            [
+              "Tomaten mit Mozzarella",
+              "",
+              ""
+            ]
+          ],
+          "haupt": [
+            [
+              "Leberkäse mit Spiegelei TEST",
+              "",
+              ""
+            ],
+            [
+              "TEST Speise",
+              "",
+              ""
+            ],
+            [
+              "Test speise",
+              "",
+              ""
+            ]
+          ],
+          "beil": [
+            [
+              "Kartoffel",
+              "",
+              ""
+            ],
+            [
+              "Vanillesauce",
+              "",
+              ""
+            ]
+          ],
+          "des": [
+            [
+              "Marillenknödel",
+              "",
+              ""
+            ]
+          ]
+        }
+      }
+    }
+  ]
 }
